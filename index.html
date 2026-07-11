@@ -42,7 +42,6 @@
                     <li><a href="#services" class="nav-link">Services</a></li>
                     <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
                     <li><a href="#process" class="nav-link">Process</a></li>
-                    <li><a href="#calculator" class="nav-link">ROI</a></li>
                     <li><a href="#faq" class="nav-link">FAQ</a></li>
                 </ul>
                 <div class="nav-actions">
@@ -258,27 +257,7 @@
             </div>
         </section>
 
-        <!-- Stats Section -->
-        <section class="stats-section section-padding">
-            <div class="container stats-container">
-                <div class="stat-box reveal">
-                    <span class="stat-num" data-target="240">0</span>
-                    <span class="stat-lbl">Projects Delivered</span>
-                </div>
-                <div class="stat-box reveal">
-                    <span class="stat-num" data-target="180">0</span>
-                    <span class="stat-lbl">Happy Clients</span>
-                </div>
-                <div class="stat-box reveal">
-                    <span class="stat-num" data-target="8">0</span>
-                    <span class="stat-lbl">Years of Experience</span>
-                </div>
-                <div class="stat-box reveal">
-                    <span class="stat-num" data-target="99">0%</span>
-                    <span class="stat-lbl">Client Satisfaction</span>
-                </div>
-            </div>
-        </section>
+
 
         <!-- Portfolio Showcase -->
         <section class="portfolio-section section-padding" id="portfolio">
@@ -453,92 +432,7 @@
             </div>
         </section>
 
-        <!-- ROI Calculator Section -->
-        <section class="calculator-section section-padding" id="calculator">
-            <div class="container">
-                <div class="calculator-grid">
-                    <div class="calculator-info reveal">
-                        <div class="badge">ROI Accelerator</div>
-                        <h2 class="section-title text-left">Stop Guessing. <br>Calculate Your Value.</h2>
-                        <p class="section-subtitle text-left">
-                            See how small conversion lifts from a premium Redhood website redesign directly transform your company's bottom-line revenue.
-                        </p>
-                        <div class="metrics-comparison">
-                            <div class="comparison-bar">
-                                <span class="comparison-label">Current Monthly Revenue</span>
-                                <div class="bar-track">
-                                    <div class="bar-fill current-bar-fill" style="width: 30%"></div>
-                                </div>
-                                <span class="comparison-val" id="current-rev-display">$0</span>
-                            </div>
-                            <div class="comparison-bar highlight">
-                                <span class="comparison-label">Estimated Redhood Revenue</span>
-                                <div class="bar-track">
-                                    <div class="bar-fill redhood-bar-fill" style="width: 75%"></div>
-                                </div>
-                                <span class="comparison-val" id="redhood-rev-display">$0</span>
-                            </div>
-                        </div>
-                    </div>
 
-                    <!-- Calculator Card -->
-                    <div class="calculator-card reveal">
-                        <div class="calculator-header">
-                            <h3>Growth Estimator</h3>
-                        </div>
-                        <form id="roi-form" onsubmit="return false;">
-                            <!-- Input 1: Traffic -->
-                            <div class="slider-group">
-                                <div class="slider-label-row">
-                                    <label for="traffic-slider">Monthly Traffic</label>
-                                    <span class="value-bubble" id="traffic-bubble">15,000</span>
-                                </div>
-                                <input type="range" id="traffic-slider" min="1000" max="250000" step="1000" value="25000" class="custom-slider">
-                                <div class="slider-endpoints">
-                                    <span>1K</span>
-                                    <span>250K+</span>
-                                </div>
-                            </div>
-
-                            <!-- Input 2: Conversion Rate -->
-                            <div class="slider-group">
-                                <div class="slider-label-row">
-                                    <label for="conversion-slider">Current Conversion Rate</label>
-                                    <span class="value-bubble" id="conversion-bubble">1.2%</span>
-                                </div>
-                                <input type="range" id="conversion-slider" min="0.1" max="10.0" step="0.1" value="1.5" class="custom-slider">
-                                <div class="slider-endpoints">
-                                    <span>0.1%</span>
-                                    <span>10%</span>
-                                </div>
-                            </div>
-
-                            <!-- Input 3: Avg Order Value -->
-                            <div class="slider-group">
-                                <div class="slider-label-row">
-                                    <label for="aov-slider">Average Order Value (AOV)</label>
-                                    <span class="value-bubble" id="aov-bubble">$150</span>
-                                </div>
-                                <input type="range" id="aov-slider" min="10" max="2000" step="10" value="200" class="custom-slider">
-                                <div class="slider-endpoints">
-                                    <span>$10</span>
-                                    <span>$2,000+</span>
-                                </div>
-                            </div>
-                        </form>
-
-                        <!-- Calculator Results -->
-                        <div class="calculator-results">
-                            <div class="result-box">
-                                <span class="result-title">ESTIMATED REVENUE LIFT</span>
-                                <span class="result-number" id="revenue-lift-val">$0</span>
-                                <span class="result-note">*Based on design optimization and 2.8% target conversion.</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
         <!-- Testimonials Section -->
         <section class="testimonials-section section-padding" id="testimonials">
