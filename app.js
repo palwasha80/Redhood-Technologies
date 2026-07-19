@@ -382,7 +382,7 @@ document.addEventListener('DOMContentLoaded', () => {
        11. Contact Form Budget Selection & Simulation
        ========================================================== */
     const budgetButtons = document.querySelectorAll('.budget-btn');
-    let selectedBudget = '$10k-$25k'; // Default
+    let selectedBudget = 'PKR 150k - 500k'; // Default
 
     budgetButtons.forEach(btn => {
         btn.addEventListener('click', () => {
